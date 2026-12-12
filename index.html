@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#home" class="logo">PORT<span>FOLIO.</span></a>
+
+        <nav>
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+
+        <div class="background-slider">
+            <img src="images/image 2.jpg" class="background active">
+            <img src="images/image 1.jpg" class="background">
+            <img src="images/image 3.jpg" class="background">
+        </div>
+
+        <div class="overlay"></div>
+
+        <button class="slider-btn prev" id="prevBtn">&#10094;</button>
+        <button class="slider-btn next" id="nextBtn">&#10095;</button>
+
+        <div class="home-content">
+
+            <div class="profile-container">
+                <img src="images/profile.png" alt="My Profile" class="profile">
+            </div>
+
+            <div class="intro">
+                <p class="greeting">HELLO, WELCOME TO MY WORLD!</p>
+
+                <h1>I'm <span class="highlight">Ravilyn B. Patayon</span></h1>
+
+                <h2>Computer Science Student</h2>
+
+                <p class="description">
+                    Passionate about technology, programming, creativity,
+                    and innovative digital solutions. I enjoy transforming
+                    ideas into meaningful digital experiences.
+                </p>
+
+                <div class="home-buttons">
+                    <a href="#projects" class="btn primary">Explore My Work</a>
+                    <a href="#contact" class="btn secondary">Contact Me</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="slide-indicators">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+
+        <div class="scroll-text">SCROLL TO EXPLORE ↓</div>
+
+    </section>
+
+    <section class="section about" id="about">
+
+        <div class="section-heading">
+            <p>GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-card">
+                <div class="about-icon">01</div>
+                <h3>Who Am I?</h3>
+                <p>
+                    I am a Computer Science student interested in
+                    technology, programming, and creative problem-solving.
+                    I continuously improve my knowledge and technical skills.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <div class="about-icon">02</div>
+                <h3>My Passion</h3>
+                <p>
+                    I enjoy creating websites, exploring modern technologies,
+                    designing interfaces, and developing applications
+                    that provide useful solutions.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <div class="about-icon">03</div>
+                <h3>My Goal</h3>
+                <p>
+                    My goal is to become a skilled developer,
+                    gain professional experience, and build
+                    innovative projects in the technology industry.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section skills" id="skills">
+
+        <div class="section-heading">
+            <p>WHAT I CAN DO</p>
+            <h2>My <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span>HTML & CSS</span>
+                    <span>90%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="--level:90%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span>JavaScript</span>
+                    <span>75%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="--level:75%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span>Python Programming</span>
+                    <span>85%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="--level:85%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span>UI/UX Designing</span>
+                    <span>80%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="--level:80%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span>Problem Solving</span>
+                    <span>85%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="--level:85%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span>Database Management</span>
+                    <span>70%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="--level:70%"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section projects" id="projects">
+
+        <div class="section-heading">
+            <p>MY RECENT WORK</p>
+            <h2>Featured <span>Projects</span></h2>
+        </div>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <div class="project-number">PROJECT 01</div>
+                <div class="project-symbol">🌐</div>
+                <h3>Portfolio Website</h3>
+                <p>
+                    A personal website showcasing my background,
+                    skills, and achievements using HTML, CSS, and JavaScript.
+                </p>
+                <span class="project-tag">HTML / CSS / JS</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">PROJECT 02</div>
+                <div class="project-symbol">📦</div>
+                <h3>Inventory System</h3>
+                <p>
+                    An inventory management application that uses
+                    searching, sorting, and data visualization.
+                </p>
+                <span class="project-tag">Python / Streamlit</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">PROJECT 03</div>
+                <div class="project-symbol">◈</div>
+                <h3>EnduraTrack</h3>
+                <p>
+                    A fitness tracking application concept designed
+                    to monitor activities and improve user endurance.
+                </p>
+                <span class="project-tag">UI/UX / Figma</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+
+        <div class="section-heading">
+            <p>LET'S CONNECT</p>
+            <h2>Contact <span>Me</span></h2>
+        </div>
+
+        <div class="contact-content">
+
+            <div class="contact-info">
+                <h3>Let's create something amazing!</h3>
+                <p>
+                    Have a project, opportunity, or idea?
+                    Feel free to send me a message.
+                </p>
+
+                <p>✉ yourname@email.com</p>
+                <p>⌖ Philippines</p>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+
+                <input type="text" placeholder="Your Name" required>
+
+                <input type="email" placeholder="Your Email" required>
+
+                <input type="text" placeholder="Subject" required>
+
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+
+                <button type="submit" class="btn primary">
+                    Send Message →
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <footer>
+        <h3>PORT<span>FOLIO.</span></h3>
+        <p>Designed & Developed with Passion.</p>
+        <p class="copyright">
+            © 2026 My Portfolio. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
